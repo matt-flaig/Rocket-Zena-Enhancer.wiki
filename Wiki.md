@@ -4,7 +4,7 @@
 Choose between the regular Zena theme or an inverted color scheme.
 
 ### Multi-line Variable Entry in Operations
-By-default Zena does not allow line-breaks in User Input. Choose "Yes" on this option to allow multi-line entries to be entered in the User Input > Details pane of Operations.
+By-default Zena does not allow line-breaks in User Input. Choose "Yes" on this option to allow multi-line entries to be entered in the **User Input** > **Details** pane of Operations. (This only applies to Zena version 4.3.1.61)
 
 ### Auto-Expand Folders
 Input a (comma separated) list of folder names which should be auto-expanded when they appear. This saves you the time it takes to manually click to open each folder.
